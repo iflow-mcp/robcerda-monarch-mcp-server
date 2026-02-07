@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "monarch-mcp-server"
+name = "iflow-mcp_robcerda-monarch-mcp-server"
 version = "0.1.0"
 description = "Model Context Protocol (MCP) server for Monarch Money personal finance platform"
 readme = "README.md"
@@ -18,7 +18,7 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.12",
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = [
     "mcp[cli]>=1.0.0",
     "monarchmoney>=0.1.15",
@@ -45,7 +45,7 @@ Repository = "https://github.com/robcerda/monarch-mcp-server"
 Issues = "https://github.com/robcerda/monarch-mcp-server/issues"
 
 [project.scripts]
-monarch-mcp-server = "monarch_mcp_server.server:main"
+iflow-mcp_robcerda-monarch-mcp-server = "monarch_mcp_server.server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
